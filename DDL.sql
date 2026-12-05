@@ -1,0 +1,24 @@
+-- To create database this is the command --
+
+CREATE DATABASE db1 ;
+USE db1 ;
+CREATE TABLE t1 (
+id INT ,
+name VARCHAR (8) ,
+age INT ,
+emial VARCHAR (30) 
+) ;
+
+ALTER TABLE t1 RENAME COLUMN emial to email ;
+
+ALTER TABLE t1 ADD COLUMN Ph_no INT (10) ;
+
+ALTER TABLE t1 ADD PRIMARY KEY (id) ;
+
+ALTER TABLE t1 MODIFY COLUMN Ph_no BIGINT (10) ;
+
+ALTER TABLE t1 ADD CONSTRAINT c1 UNIQUE (id) ;
+
+ALTER TABLE t1 DROP CONSTRAINT c1 ;
+
+
